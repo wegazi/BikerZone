@@ -7,12 +7,12 @@ class DropdownCustom extends StatefulWidget {
   final ValueChanged<String?>? onChanged;
   final String labelText;
   const DropdownCustom({
-    Key? key,
+    super.key,
     required this.dropdownList,
     required this.dropdownValue,
     required this.onChanged,
     this.labelText = "",
-  }) : super(key: key);
+  });
 
   @override
   State<DropdownCustom> createState() => _DropdownCustomState();
