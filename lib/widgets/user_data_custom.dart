@@ -9,7 +9,7 @@ class UserDataCustom extends StatelessWidget {
   final String textTitle;
   final UserC user;
   bool canEdit;
-  UserDataCustom({Key? key, required this.itemsList, required this.textTitle, required this.user, this.canEdit = true}) : super(key: key);
+  UserDataCustom({super.key, required this.itemsList, required this.textTitle, required this.user, this.canEdit = true});
 
   @override
   Widget build(BuildContext context) {

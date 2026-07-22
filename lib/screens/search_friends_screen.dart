@@ -19,7 +19,7 @@ class _SearchFriendsScreenState extends State<SearchFriendsScreen> {
   Future<QuerySnapshot>? usersList;
   String usernameText = '';
 
-  initSearchFromTheBeginning(String text) {
+  void initSearchFromTheBeginning(String text) {
     if (text != '') {
       text = text.toLowerCase();
 

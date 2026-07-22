@@ -2,7 +2,7 @@ import 'package:bikerzone/widgets/bottom_navigation_custom.dart';
 import 'package:flutter/material.dart';
 
 class SkeletonScreen extends StatefulWidget {
-  const SkeletonScreen({Key? key}) : super(key: key);
+  const SkeletonScreen({super.key});
 
   @override
   State<SkeletonScreen> createState() => _SkeletonScreenState();
@@ -27,7 +27,7 @@ class _SkeletonScreenState extends State<SkeletonScreen> {
 }
 
 class NavbarWidget extends StatefulWidget {
-  const NavbarWidget({Key? key}) : super(key: key);
+  const NavbarWidget({super.key});
 
   @override
   State<NavbarWidget> createState() => _NavbarWidgetState();
